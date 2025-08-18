@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:online_api_shoping_app/home_page.dart';
+import 'package:online_api_shoping_app/screens/cart_screen.dart';
+import 'package:online_api_shoping_app/screens/category_screen.dart';
 
 class BottomNavigation extends StatefulWidget {
   const BottomNavigation({super.key});
@@ -13,18 +15,9 @@ class _MyHomePageState extends State<BottomNavigation> {
 
   static const List<Widget> _pages = <Widget>[
     HomePage(),
-    Center(
-      child: Text(
-        '',
-        style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
-      ),
-    ),
-    Center(
-      child: Text(
-        '',
-        style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
-      ),
-    ),
+    CategoryScreen(),
+    CartScreen(),
+
     Center(
       child: Text(
         '',
