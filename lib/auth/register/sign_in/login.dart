@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:online_api_shoping_app/auth/register/create_users.dart';
 import 'package:online_api_shoping_app/auth/register/sign_in/login_provider.dart';
-import 'package:online_api_shoping_app/bottom%20nav/bottom_navigation.dart';
 
 class Login extends StatefulWidget {
   const Login({super.key});
@@ -33,6 +32,7 @@ class LoginState extends State<Login> {
 
     if (_formKey.currentState!.validate()) {
       await loginProvider.login(
+        context,
         _emailController.text.trim(),
         _passwordController.text.trim(),
       );
@@ -40,10 +40,6 @@ class LoginState extends State<Login> {
         isLoading = false;
       });
     }
-    Navigator.push(
-      context,
-      MaterialPageRoute(builder: (context) => BottomNavigation()),
-    );
   }
 
   @override
